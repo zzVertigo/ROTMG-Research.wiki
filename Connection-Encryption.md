@@ -12,6 +12,10 @@ Incoming Cipher Key: c79332b197f92ba85ed281a023
 
 Outgoing Cipher Key: 6a39570cc9de4ec71d64821894
 
+RANDOM1: 311f80691451c71b09a13a2a6e
+
+RANDOM2: 72c5583cafb6818995cbd74b80
+
 RSA Public Key: 
 
 -----BEGIN PUBLIC KEY-----
