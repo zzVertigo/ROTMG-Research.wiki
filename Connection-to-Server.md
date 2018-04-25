@@ -3,6 +3,9 @@ Location: kabam.rotmg.messaging.imp.GameServerConcrete
 Functions Used:
  - OnConnection()
 
+Address: Unknown
+Port: 2050
+
 Step 1: Client initializes the encryptConnection()
 
 Step 2: The client creates the new HelloMessage (Message sent to server upon connection)
