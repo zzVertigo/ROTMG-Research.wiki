@@ -1,0 +1,16 @@
+Location: kabam.rotmg.imp.GameServerConcrete
+
+Functions Used:
+ - OnConnection()
+
+Step 1: Client initializes the encryptConnection()
+
+Step 2: The client creates the new HelloMessage (Message sent to server upon connection)
+
+Step 3: The client grabs all its necessary values and sets the variables
+
+Things to note about step 3:
+ - The GUID is the UserID
+ - The GUID, Password and Secret are all encrypted RSA
+
+Step 4: Finally after setting all the variables the client forwards this packet to the server.
