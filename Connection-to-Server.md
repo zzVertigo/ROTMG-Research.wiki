@@ -3,7 +3,9 @@ Location: kabam.rotmg.messaging.imp.GameServerConcrete
 Functions Used:
  - OnConnection()
 
-Address: Unknown
+Address: 
+ - Production: 54.234.151.78 (ec2-54-234-151-78.compute-1.amazonaws.com)
+
 Port: 2050
 
 Step 1: Client initializes the encryptConnection()
