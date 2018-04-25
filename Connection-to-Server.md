@@ -1,4 +1,4 @@
-Location: kabam.rotmg.imp.GameServerConcrete
+Location: kabam.rotmg.messaging.imp.GameServerConcrete
 
 Functions Used:
  - OnConnection()
