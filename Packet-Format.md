@@ -1,4 +1,4 @@
-Message Length = Signed Integer
+Message Length = Signed Integer (reversed)
 
 MessageID = Byte
 
