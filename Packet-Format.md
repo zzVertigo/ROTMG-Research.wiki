@@ -1,5 +1,5 @@
-MessageID = Unsigned Integer
-
 Message Length = Signed Integer
 
-Header = 8 bytes?
+MessageID = Byte
+
+Header = 5 bytes
